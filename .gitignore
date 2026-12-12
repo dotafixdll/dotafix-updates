@@ -1,7 +1,5 @@
-bin/
-release/
-*.private.xml
-*.pfx
-*.p12
-*.partial
+# Public repository contains the download page only.
+*
+!.gitignore
+!README.md
 
