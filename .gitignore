@@ -1,0 +1,7 @@
+bin/
+release/
+*.private.xml
+*.pfx
+*.p12
+*.partial
+
