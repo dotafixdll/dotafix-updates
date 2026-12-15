@@ -19,4 +19,8 @@ Extreme Injector (`sdadads.exe`) и его конфиг также скачив�
 По умолчанию DLL сохраняется в «Загрузки», файлы Melonity — в `C:\Melonity`.
 Если DLL нужна в другом месте, нажмите **«Путь к DLL…»**.
 
+Карта **[Map] Melonity Low Poly Map** также устанавливается и обновляется
+автоматически. После обновления выберите её в **Settings → Resources**
+перед загрузкой карты.
+
 [Канал DotaFix](https://t.me/dotafixdll)
